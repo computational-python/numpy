@@ -495,3 +495,111 @@ $$Ax = x\lambda$$
 * https://www.scipy-lectures.org/intro/numpy/index.html
 * Videos: https://pyvideo.org/search.html?q=numpy
 
+---
+
+
+## Matplotlib
+
+- The standard 2D-plotting library in Python
+- Production-quality graphs
+- Interactive and non-interactive use
+- Many output formats
+- Flexible and customizable
+
+---
+
+## First example
+
+### The absolute minimum  you need to know
+
+* You have a set of points (x,y) on file `data.txt`
+
+~~~
+-3.141593 -0.000000
+-3.013364 -0.127877
+-2.885136 -0.253655
+...
+3.141593 0.000000
+~~~
+--
+
+* How do you get to  this
+
+<img src="img/sin.png" height="250" />
+
+---
+
+### Next
+
+* Import the plotting library
+
+~~~
+>>> import matplotlib.pyplot as plt
+>>> import numpy as np
+
+~~~
+
+--
+
+* Load the data from file
+
+~~~
+>>> data = np.loadtxt('data.txt') # doctest: +SKIP 
+
+~~~
+--
+
+* Call the `plot` function
+
+~~~
+>>> plt.plot(data[:, 0], data[:, 1]) # doctest: +SKIP 
+
+~~~
+--
+
+* Show the result
+
+~~~
+>>> plt.show() # doctest: +SKIP 
+
+~~~
+
+---
+
+### Next? 
+
+#### Refinement
+
+* Change color, linestyle, linewidth
+--
+
+
+* Change window size (ylim)
+--
+
+
+* Change xticks
+--
+
+
+* Set title
+--
+
+
+* Multi-line plots
+--
+
+
+* Legends
+
+---
+
+### In practice
+
+How do you do when need a particlar type of figure?
+
+* Go to the matplotlib gallery: https://matplotlib.org/gallery
+* Try some exercises at https://scipy-lectures.github.io/intro/matplotlib/matplotlib.html#other-types-of-plots-examples-and-exercises
+* See also: https://realpython.com/python-matplotlib-guide/
+
+
